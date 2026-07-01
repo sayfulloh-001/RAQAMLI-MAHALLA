@@ -1,0 +1,8 @@
+{
+  "name": "Qorganabod",
+  "description": "Mahalla aholisi, rahbariyati va xizmatlarini birlashtiruvchi zamonaviy raqamli platforma. Onlayn arizalar, mahalla yettiligi bilan aloqa va qo'shnichilik xizmatlari bozori.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
